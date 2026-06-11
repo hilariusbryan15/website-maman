@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,14 +11,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
-
 <body>
 
     <!-- Navbar -->
     <nav id="navbar">
+        <div class="nav-contact-bar">
+            <div class="container">
+                <span class="nav-contact-item">
+                    <i data-lucide="mail"></i> info@cnpoverseas.com
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="phone"></i> +62 812-3456-7890
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="map-pin"></i> Gresik, Jawa Timur
+                </span>
+            </div>
+        </div>
         <div class="nav-inner">
             <a href="index.html" class="nav-logo">
                 <img src="Logo Website.png" alt="CNP Logo" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="brand-name">PT. CNP Overseas</span>
+                    <span class="brand-sub">Produsen & Distributor</span>
+                </div>
             </a>
             <div class="nav-links">
                 <a href="index.html">Beranda</a>
@@ -43,137 +58,119 @@
         </div>
     </nav>
 
-    <!-- Page Hero -->
-    <section class="page-hero">
+    <!-- Page Header (Breadcrumb) -->
+    <section class="section" style="margin-top: 72px; padding-bottom: 0;">
         <div class="container">
-            <div class="page-hero-content">
-                <div class="breadcrumb">
-                    <a href="index.html">Beranda</a>
-                    <span class="sep">/</span>
-                    <span>Tentang Kami</span>
-                </div>
-                <div class="label">Profil Perusahaan</div>
-                <h1>PT. Cahaya Niaga Persada Overseas</h1>
-                <p>Produsen kayu berkualitas dan distributor produk industri terpercaya di Indonesia.</p>
+            <div class="breadcrumb" style="font-size: 0.813rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+                <a href="index.html" style="color: var(--color-primary);">Beranda</a>
+                <span style="margin: 0 8px; color: var(--color-text-light);">/</span>
+                <span style="color: var(--color-text); font-weight: 500;">Tentang Kami</span>
             </div>
         </div>
     </section>
 
-    <!-- About Content -->
-    <section class="section value-props">
+    <!-- Main Content: Sidebar + Profile -->
+    <section class="section">
         <div class="container">
-            <div class="about-content-grid">
-                <div class="about-img-wrap reveal">
-                    <img src="hero_warehouse.png" alt="Gudang PT CNP Overseas">
-                    <div class="about-img-badge">
-                        <span class="badge-icon"><i data-lucide="factory"></i></span>
-                        <div class="badge-text">
-                            <h4>Berbasis di Gresik</h4>
-                            <p>Jawa Timur, Indonesia</p>
+            <div class="about-page-layout">
+                <!-- Sidebar -->
+                <aside class="about-sidebar" id="aboutSidebar">
+                    <h4>Menu</h4>
+                    <a href="#" class="active" data-target="profil">Profil Perusahaan</a>
+                    <a href="#" data-target="visimisi">Visi & Misi</a>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="about-page-main" id="profil">
+                    <span class="section-label">Profil Perusahaan</span>
+                    <h2>PT. Cahaya Niaga Persada Overseas</h2>
+
+                    <img src="assets/Home-About.jpg" alt="PT CNP Overseas" class="about-page-image">
+
+                    <p>PT. Cahaya Niaga Persada Overseas adalah perusahaan manufaktur dan distribusi yang berbasis di Gresik, Jawa Timur. Fokus utama kami adalah produksi kayu berkualitas dengan standar industri tinggi. Melalui jaringan distribusi yang luas, kami juga menghadirkan berbagai produk industri untuk memenuhi kebutuhan bisnis Anda.</p>
+
+                    <p>Sebagai produsen dengan kontrol kualitas penuh, kami memberikan keunggulan yang tidak bisa Anda dapatkan dari trading company biasa. Kayu adalah core business kami — dengan produksi sendiri, kami menjamin kualitas, ketersediaan, dan harga yang kompetitif.</p>
+
+                    <!-- Key Highlights -->
+                    <div class="about-highlights">
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon"><i data-lucide="factory"></i></div>
+                            <div class="about-highlight-text">
+                                <h4>Produsen Langsung</h4>
+                                <p>Produksi kayu sendiri dengan kontrol kualitas penuh dari hulu ke hilir.</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon"><i data-lucide="package"></i></div>
+                            <div class="about-highlight-text">
+                                <h4>Distribusi Luas</h4>
+                                <p>Jaringan distribusi menjangkau berbagai sektor industri di Indonesia.</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon"><i data-lucide="handshake"></i></div>
+                            <div class="about-highlight-text">
+                                <h4>Mitra Terpercaya</h4>
+                                <p>Ratusan mitra bisnis dari berbagai sektor telah bekerjasama dengan kami.</p>
+                            </div>
+                        </div>
+                        <div class="about-highlight">
+                            <div class="about-highlight-icon"><i data-lucide="shield-check"></i></div>
+                            <div class="about-highlight-text">
+                                <h4>Kualitas Terjamin</h4>
+                                <p>Setiap produk melalui proses quality control yang ketat dan konsisten.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Statistics -->
+                    <div class="about-stats-row">
+                        <div class="about-stat-item">
+                            <span class="about-stat-line"></span>
+                            <div class="about-stat-val">10+</div>
+                            <div class="about-stat-label">Tahun Pengalaman</div>
+                        </div>
+                        <div class="about-stat-item">
+                            <span class="about-stat-line"></span>
+                            <div class="about-stat-val">500+</div>
+                            <div class="about-stat-label">Mitra Bisnis</div>
+                        </div>
+                        <div class="about-stat-item">
+                            <span class="about-stat-line"></span>
+                            <div class="about-stat-val">1000+</div>
+                            <div class="about-stat-label">Unit Terjual</div>
+                        </div>
+                        <div class="about-stat-item">
+                            <span class="about-stat-line"></span>
+                            <div class="about-stat-val">100%</div>
+                            <div class="about-stat-label">Produksi Sendiri</div>
                         </div>
                     </div>
                 </div>
-                <div class="about-text reveal delay-1">
-                    <div class="label">Tentang Kami</div>
-                    <h2>Perusahaan Manufaktur & Distribusi</h2>
-                    <p>PT. Cahaya Niaga Persada Overseas adalah perusahaan manufaktur dan distribusi yang berbasis di
-                        Gresik, Jawa Timur. Fokus utama kami adalah produksi kayu berkualitas dengan standar industri
-                        tinggi.</p>
-                    <p style="margin-top: 16px;">Dengan pengalaman lebih dari 10 tahun, kami telah melayani ratusan
-                        perusahaan konstruksi, industri furnitur, dan distributor di seluruh Indonesia. Komitmen kami
-                        adalah menyediakan produk berkualitas dengan harga kompetitif dan pengiriman yang tepat waktu.
-                    </p>
-                    <div class="about-points">
-                        <div class="about-point">
-                            <div class="about-point-icon"><i data-lucide="target"></i></div>
-                            <div class="about-point-text">
-                                <h4>Fokus pada Kualitas</h4>
-                                <p>Kayu produksi sendiri dengan quality control ketat di setiap tahap.</p>
-                            </div>
+
+                <!-- Visi & Misi (hidden initially, shown via JS) -->
+                <div class="about-page-main" id="visimisi" style="display: none;">
+                    <span class="section-label">Visi & Misi</span>
+                    <h2>Visi dan Misi Perusahaan</h2>
+                    <p style="margin-bottom: var(--space-xl);">Visi dan misi yang menjadi landasan setiap langkah dan keputusan kami dalam menjalankan bisnis.</p>
+
+                    <div class="visi-misi-grid">
+                        <div class="visi-card">
+                            <div class="card-icon"><i data-lucide="eye"></i></div>
+                            <h3>Visi</h3>
+                            <p>Menjadi produsen dan distributor produk kayu serta produk industri terdepan yang terpercaya, inovatif, dan berkelanjutan di Indonesia.</p>
                         </div>
-                        <div class="about-point">
-                            <div class="about-point-icon"><i data-lucide="handshake"></i></div>
-                            <div class="about-point-text">
-                                <h4>Kerjasama Jangka Panjang</h4>
-                                <p>Kami membangun hubungan bisnis yang berkelanjutan dengan semua mitra.</p>
-                            </div>
-                        </div>
-                        <div class="about-point">
-                            <div class="about-point-icon"><i data-lucide="trending-up"></i></div>
-                            <div class="about-point-text">
-                                <h4>Pengembangan Berkelanjutan</h4>
-                                <p>Terus berinovasi untuk meningkatkan produk dan layanan.</p>
-                            </div>
+                        <div class="misi-card">
+                            <div class="card-icon"><i data-lucide="target"></i></div>
+                            <h3>Misi</h3>
+                            <ul>
+                                <li><span class="check-icon">✓</span> Menyediakan produk kayu berkualitas tinggi yang memenuhi standar industri nasional.</li>
+                                <li><span class="check-icon">✓</span> Membangun jaringan distribusi yang andal dan tepat waktu ke seluruh wilayah Indonesia.</li>
+                                <li><span class="check-icon">✓</span> Menjalin kemitraan jangka panjang yang saling menguntungkan dengan pelanggan dan pemasok.</li>
+                                <li><span class="check-icon">✓</span> Terus berinovasi dalam proses produksi dan pengembangan produk untuk memenuhi kebutuhan pasar.</li>
+                            </ul>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Metrics -->
-    <section class="section" style="background: var(--color-primary);">
-        <div class="container">
-            <div class="about-preview-grid" style="grid-template-columns: repeat(4, 1fr);">
-                <div class="about-metric reveal">
-                    <div class="metric-val">10+</div>
-                    <div class="metric-label">Tahun Pengalaman</div>
-                </div>
-                <div class="about-metric reveal delay-1">
-                    <div class="metric-val">500+</div>
-                    <div class="metric-label">Mitra Bisnis</div>
-                </div>
-                <div class="about-metric reveal delay-2">
-                    <div class="metric-val">1000+</div>
-                    <div class="metric-label">Unit Terjual</div>
-                </div>
-                <div class="about-metric reveal delay-3">
-                    <div class="metric-val">100%</div>
-                    <div class="metric-label">Produksi Sendiri</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Values -->
-    <section class="section" style="background: white;">
-        <div class="container">
-            <div class="section-header center">
-                <div class="label">Nilai Perusahaan</div>
-                <h2>Prinsip yang Kami Pegang</h2>
-                <p>Nilai-nilai ini menjadi dasar dari setiap keputusan dan tindakan kami.</p>
-            </div>
-            <div class="value-grid">
-                <div class="value-card reveal">
-                    <div class="value-icon"><i data-lucide="gem"></i></div>
-                    <h3>Kualitas</h3>
-                    <p>Kami tidak berkompromi dengan kualitas. Setiap produk yang keluar dari fasilitas kami harus
-                        memenuhi standar tertinggi.</p>
-                </div>
-                <div class="value-card reveal delay-1">
-                    <div class="value-icon"><i data-lucide="clock"></i></div>
-                    <h3>Keandalan</h3>
-                    <p>Supply stabil dan pengiriman tepat waktu adalah komitmen kami kepada setiap pelanggan.</p>
-                </div>
-                <div class="value-card reveal delay-2">
-                    <div class="value-icon"><i data-lucide="message-circle"></i></div>
-                    <h3>Transparansi</h3>
-                    <p>Komunikasi terbuka dan jujur dengan mitra bisnis adalah kunci hubungan yang kuat.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section cta-banner">
-        <div class="container">
-            <div class="cta-banner-inner">
-                <h2>Bergabung dengan Partner Kami</h2>
-                <p>Terbuka untuk peluang kerjasama bisnis jangka panjang. Mari diskusi bagaimana kami bisa saling
-                    menguntungkan.</p>
-                <div class="cta-banner-actions">
-                    <a href="kontak.html" class="btn btn-primary btn-lg">Hubungi Kami</a>
-                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-wa btn-lg"><i data-lucide="message-circle"></i> WhatsApp</a>
                 </div>
             </div>
         </div>
@@ -236,7 +233,32 @@
     <script src="script.js"></script>
     <script>
         lucide.createIcons();
+
+        // Sidebar navigation toggle
+        const sidebar = document.getElementById('aboutSidebar');
+        const profil = document.getElementById('profil');
+        const visimisi = document.getElementById('visimisi');
+
+        sidebar.addEventListener('click', function(e) {
+            const link = e.target.closest('a');
+            if (!link) return;
+
+            e.preventDefault();
+            const target = link.dataset.target;
+
+            // Update active state
+            sidebar.querySelectorAll('a').forEach(a => a.classList.remove('active'));
+            link.classList.add('active');
+
+            // Show/hide content
+            if (target === 'profil') {
+                profil.style.display = 'block';
+                visimisi.style.display = 'none';
+            } else if (target === 'visimisi') {
+                profil.style.display = 'none';
+                visimisi.style.display = 'block';
+            }
+        });
     </script>
 </body>
-
 </html>

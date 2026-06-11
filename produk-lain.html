@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,14 +11,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
-
 <body>
 
     <!-- Navbar -->
     <nav id="navbar">
+        <div class="nav-contact-bar">
+            <div class="container">
+                <span class="nav-contact-item">
+                    <i data-lucide="mail"></i> info@cnpoverseas.com
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="phone"></i> +62 812-3456-7890
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="map-pin"></i> Gresik, Jawa Timur
+                </span>
+            </div>
+        </div>
         <div class="nav-inner">
             <a href="index.html" class="nav-logo">
                 <img src="Logo Website.png" alt="CNP Logo" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="brand-name">PT. CNP Overseas</span>
+                    <span class="brand-sub">Produsen & Distributor</span>
+                </div>
             </a>
             <div class="nav-links">
                 <a href="index.html">Beranda</a>
@@ -43,115 +58,130 @@
         </div>
     </nav>
 
-    <!-- Page Hero -->
-    <section class="page-hero"
-        style="background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-secondary-dark) 100%);">
+    <!-- Breadcrumb -->
+    <section class="section" style="margin-top: 72px; padding-bottom: 0;">
         <div class="container">
-            <div class="page-hero-content">
-                <div class="breadcrumb">
-                    <a href="index.html">Beranda</a>
-                    <span class="sep">/</span>
-                    <span>Produk Lain</span>
-                </div>
-                <div class="label">Produk Distributor</div>
-                <h1>Produk Industri & Komoditi</h1>
-                <p>Selain kayu produksi sendiri, kami juga menyediakan berbagai produk industri dan komoditi melalui
-                    jaringan distributor terpercaya.</p>
+            <div class="breadcrumb" style="font-size: 0.813rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+                <a href="index.html" style="color: var(--color-primary);">Beranda</a>
+                <span style="margin: 0 8px; color: var(--color-text-light);">/</span>
+                <span style="color: var(--color-text); font-weight: 500;">Produk Lain</span>
             </div>
         </div>
     </section>
 
-    <!-- Intro -->
-    <section class="section value-props">
+    <!-- Page Header -->
+    <section class="section" style="padding-bottom: 0;">
         <div class="container">
-            <div class="section-header center">
-                <div class="label">Jaringan Distribusi</div>
-                <h2>Produk Berkualitas Melalui Partner Terpercaya</h2>
-                <p>Kami menghadirkan berbagai produk industri dan komoditi untuk memenuhi kebutuhan bisnis Anda,
-                    semuanya melalui jaringan distributor yang sudah teruji dan terpercaya.</p>
-            </div>
-            <div class="value-grid">
-                <div class="value-card reveal">
-                    <div class="value-icon"
-                        style="background: linear-gradient(135deg, rgba(79,111,82,0.10), rgba(79,111,82,0.18));"><i data-lucide="handshake"></i>
-                    </div>
-                    <h3>Partner Terpercaya</h3>
-                    <p>Semua produk distribusi berasal dari supplier dan manufacturer yang sudah terverifikasi
-                        kualitasnya.</p>
-                </div>
-                <div class="value-card reveal delay-1">
-                    <div class="value-icon"
-                        style="background: linear-gradient(135deg, rgba(79,111,82,0.10), rgba(79,111,82,0.18));"><i data-lucide="search"></i>
-                    </div>
-                    <h3>Quality Assured</h3>
-                    <p>Produk melewati seleksi ketat sebelum masuk ke jaringan distribusi kami.</p>
-                </div>
-                <div class="value-card reveal delay-2">
-                    <div class="value-icon"
-                        style="background: linear-gradient(135deg, rgba(79,111,82,0.10), rgba(79,111,82,0.18));"><i data-lucide="package"></i>
-                    </div>
-                    <h3>Pengiriman Terintegrasi</h3>
-                    <p>Memanfaatkan jaringan distribusi yang sama dengan produk kayu utama kami.</p>
-                </div>
+            <div class="section-header">
+                <span class="section-label">Produk Distribusi</span>
+                <h2 class="section-title">Produk Industri & Komoditi</h2>
+                <p class="section-desc" style="max-width: 620px;">Selain kayu produksi sendiri, kami juga menyediakan berbagai produk industri dan komoditi melalui jaringan distributor terpercaya.</p>
             </div>
         </div>
     </section>
 
-    <!-- Products Grid -->
-    <section class="section-sm" style="background: var(--color-bg);">
+    <!-- Filter Tabs + Product Grid -->
+    <section class="section" style="background: var(--color-white);">
         <div class="container">
-            <div class="section-header center">
-                <div class="label">Katalog Produk</div>
-                <h2>Produk yang Kami Distribusikan</h2>
-                <p>Berbagai produk berkualitas untuk memenuhi kebutuhan industri dan bisnis Anda.</p>
+
+            <!-- Filter Tabs -->
+            <div class="product-filter-tabs" id="filterTabs">
+                <button class="active" data-filter="all">Semua</button>
+                <button data-filter="industri">Industri</button>
+                <button data-filter="pertanian">Pertanian</button>
+                <button data-filter="peternakan">Peternakan</button>
             </div>
-            <div class="dist-grid">
-                <div class="dist-card reveal">
-                    <span class="dist-icon"><i data-lucide="sparkles"></i></span>
-                    <h3>Garam</h3>
-                    <p>Garam industri dan konsumsi berkualitas tinggi untuk berbagai kebutuhan industri makanan dan
-                        rumah tangga.</p>
+
+            <!-- Product Grid -->
+            <div class="products-grid" id="productGrid">
+
+                <!-- 1. Garam -->
+                <div class="product-card" data-category="industri">
+                    <div class="product-card-img">
+                        <span class="product-card-tag">Produk Unggulan</span>
+                        <img src="assets/Home-About.jpg" alt="Garam Industri">
+                    </div>
+                    <div class="product-card-body">
+                        <h3>Garam</h3>
+                        <p>Garam industri dan konsumsi berkualitas tinggi untuk berbagai kebutuhan industri makanan dan rumah tangga.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
+                    </div>
                 </div>
-                <div class="dist-card reveal delay-1">
-                    <span class="dist-icon"><i data-lucide="flame"></i></span>
-                    <h3>Pasta Cabai</h3>
-                    <p>Pasta cabai premium untuk industri makanan, HORECA, dan distribusi retail dengan berbagai
-                        variant.</p>
+
+                <!-- 2. Pasta Cabai -->
+                <div class="product-card" data-category="industri">
+                    <div class="product-card-img">
+                        <img src="assets/Home-About.jpg" alt="Pasta Cabai" style="filter: hue-rotate(30deg);">
+                    </div>
+                    <div class="product-card-body">
+                        <h3>Pasta Cabai</h3>
+                        <p>Pasta cabai premium untuk industri makanan, HORECA, dan distribusi retail dengan berbagai varian.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
+                    </div>
                 </div>
-                <div class="dist-card reveal delay-2">
-                    <span class="dist-icon"><i data-lucide="sprout"></i></span>
-                    <h3>Pupuk Organik</h3>
-                    <p>Pupuk organik berkualitas untuk pertanian dan perkebunan. Ramah lingkungan dan berkelanjutan.</p>
+
+                <!-- 3. Pupuk Organik -->
+                <div class="product-card" data-category="pertanian">
+                    <div class="product-card-img">
+                        <img src="assets/Home-About.jpg" alt="Pupuk Organik" style="filter: hue-rotate(60deg);">
+                    </div>
+                    <div class="product-card-body">
+                        <h3>Pupuk Organik</h3>
+                        <p>Pupuk organik berkualitas untuk pertanian dan perkebunan. Ramah lingkungan dan berkelanjutan.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
+                    </div>
                 </div>
-                <div class="dist-card reveal">
-                    <span class="dist-icon"><i data-lucide="flame"></i></span>
-                    <h3>Arang</h3>
-                    <p>Arang berkualitas untuk BBQ, industri, dan energi. Sumber daya alam yang berkualitas.</p>
+
+                <!-- 4. Arang -->
+                <div class="product-card" data-category="industri">
+                    <div class="product-card-img">
+                        <img src="assets/Home-About.jpg" alt="Arang" style="filter: hue-rotate(90deg);">
+                    </div>
+                    <div class="product-card-body">
+                        <h3>Arang</h3>
+                        <p>Arang berkualitas untuk BBQ, industri, dan energi. Sumber daya alam yang berkualitas.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
+                    </div>
                 </div>
-                <div class="dist-card reveal delay-1">
-                    <span class="dist-icon"><i data-lucide="cog"></i></span>
-                    <h3>Sparepart Alat Berat</h3>
-                    <p>Sparepart dan komponen untuk alat berat. Original dan aftermarket berkualitas.</p>
+
+                <!-- 5. Sparepart Alat Berat -->
+                <div class="product-card" data-category="industri">
+                    <div class="product-card-img">
+                        <span class="product-card-tag">Teknikal</span>
+                        <img src="assets/Home-About.jpg" alt="Sparepart Alat Berat" style="filter: hue-rotate(120deg);">
+                    </div>
+                    <div class="product-card-body">
+                        <h3>Sparepart Alat Berat</h3>
+                        <p>Sparepart dan komponen untuk alat berat. Original dan aftermarket berkualitas.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
+                    </div>
                 </div>
-                <div class="dist-card reveal delay-2">
-                    <span class="dist-icon"><i data-lucide="circle-dot"></i></span>
-                    <h3>Ternak</h3>
-                    <p>Produk peternakan berkualitas. Peternakan terintegrasi untuk kebutuhan daging dan produk turunan.
-                    </p>
+
+                <!-- 6. Ternak -->
+                <div class="product-card" data-category="peternakan">
+                    <div class="product-card-img">
+                        <img src="assets/Home-About.jpg" alt="Produk Peternakan" style="filter: hue-rotate(150deg);">
+                    </div>
+                    <div class="product-card-body">
+                        <h3>Ternak</h3>
+                        <p>Produk peternakan berkualitas. Peternakan terintegrasi untuk kebutuhan daging dan produk turunan.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
+                    </div>
                 </div>
+
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="section cta-banner">
+    <!-- CTA Banner -->
+    <section class="section" style="background: var(--color-primary-dark); color: white; text-align: center;">
         <div class="container">
-            <div class="cta-banner-inner">
-                <h2>Butuh Produk Distribusi?</h2>
-                <p>Hubungi kami untuk informasi lebih lanjut tentang produk dan harga. Tim kami siap membantu.</p>
-                <div class="cta-banner-actions">
-                    <a href="kontak.html" class="btn btn-primary btn-lg">Hubungi Kami</a>
-                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-wa btn-lg"><i data-lucide="message-circle"></i> WhatsApp</a>
+            <div style="max-width: 640px; margin: 0 auto;">
+                <h2 style="color: white; margin-bottom: var(--space-md);">Butuh Produk Distribusi?</h2>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: var(--space-xl); font-size: 0.938rem;">Hubungi kami untuk informasi lebih lanjut tentang produk dan harga. Tim kami siap membantu.</p>
+                <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                    <a href="kontak.html" class="btn btn-white btn-lg">Hubungi Kami</a>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary btn-lg" style="background: #25D366; border-color: #25D366;"><i data-lucide="message-circle"></i> WhatsApp</a>
                 </div>
             </div>
         </div>
@@ -214,7 +244,31 @@
     <script src="script.js"></script>
     <script>
         lucide.createIcons();
+
+        // Filter tabs
+        const filterTabs = document.getElementById('filterTabs');
+        const productGrid = document.getElementById('productGrid');
+        const productCards = productGrid.querySelectorAll('.product-card');
+
+        filterTabs.addEventListener('click', function(e) {
+            const btn = e.target.closest('button');
+            if (!btn) return;
+
+            // Update active tab
+            filterTabs.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filter = btn.dataset.filter;
+
+            productCards.forEach(card => {
+                const categories = card.dataset.category;
+                if (filter === 'all' || categories.includes(filter)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
     </script>
 </body>
-
 </html>

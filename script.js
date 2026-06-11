@@ -3,10 +3,13 @@
  * Main JavaScript
  */
 
+/** Global WhatsApp number (single source of truth) */
+const WA_NUMBER = '6281234567890';
+
 document.addEventListener('DOMContentLoaded', function () {
     initNavbar();
-    initScrollReveal();
     initContactForm();
+    initWhatsAppLinks();
 });
 
 /**
@@ -52,33 +55,6 @@ function initNavbar() {
 }
 
 /**
- * Scroll reveal animation
- */
-function initScrollReveal() {
-    const reveals = document.querySelectorAll('.reveal');
-
-    if (reveals.length === 0) return;
-
-    const revealOnScroll = function () {
-        reveals.forEach(reveal => {
-            const windowHeight = window.innerHeight;
-            const revealTop = reveal.getBoundingClientRect().top;
-            const revealPoint = 150;
-
-            if (revealTop < windowHeight - revealPoint) {
-                reveal.classList.add('visible');
-            }
-        });
-    };
-
-    window.addEventListener('scroll', revealOnScroll);
-    window.addEventListener('load', revealOnScroll);
-
-    // Initial check for elements already in view
-    revealOnScroll();
-}
-
-/**
  * Contact form handling - WhatsApp redirect
  */
 function initContactForm() {
@@ -112,9 +88,22 @@ function initContactForm() {
 
         // Encode and redirect to WhatsApp
         const encodedMessage = encodeURIComponent(waMessage);
-        const whatsappUrl = `https://wa.me/6281234567890?text=${encodedMessage}`;
+        const whatsappUrl = `https://wa.me/${WA_NUMBER}?text=${encodedMessage}`;
 
         window.open(whatsappUrl, '_blank');
+    });
+}
+
+/**
+ * Replace WhatsApp href attributes with the global WA_NUMBER
+ */
+function initWhatsAppLinks() {
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function (link) {
+        const href = link.getAttribute('href');
+        const updated = href.replace(/wa\.me\/\d+/, 'wa.me/' + WA_NUMBER);
+        if (updated !== href) {
+            link.setAttribute('href', updated);
+        }
     });
 }
 

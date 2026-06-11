@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,14 +11,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
-
 <body>
 
     <!-- Navbar -->
     <nav id="navbar">
+        <div class="nav-contact-bar">
+            <div class="container">
+                <span class="nav-contact-item">
+                    <i data-lucide="mail"></i> info@cnpoverseas.com
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="phone"></i> +62 812-3456-7890
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="map-pin"></i> Gresik, Jawa Timur
+                </span>
+            </div>
+        </div>
         <div class="nav-inner">
             <a href="index.html" class="nav-logo">
                 <img src="Logo Website.png" alt="CNP Logo" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="brand-name">PT. CNP Overseas</span>
+                    <span class="brand-sub">Produsen & Distributor</span>
+                </div>
             </a>
             <div class="nav-links">
                 <a href="index.html">Beranda</a>
@@ -43,209 +58,131 @@
         </div>
     </nav>
 
-    <!-- Page Hero -->
-    <section class="page-hero">
+    <!-- Breadcrumb -->
+    <section class="section" style="margin-top: 72px; padding-bottom: 0;">
         <div class="container">
-            <div class="page-hero-content">
-                <div class="breadcrumb">
-                    <a href="index.html">Beranda</a>
-                    <span class="sep">/</span>
-                    <span>Produk Kayu</span>
-                </div>
-                <div class="label">Produksi Utama</div>
-                <h1>Produk Kayu Berkualitas Tinggi</h1>
-                <p>Kayu produksi sendiri dengan standar industri. Kualitas terjamin, supply stabil untuk kebutuhan
-                    konstruksi dan industri Anda.</p>
+            <div class="breadcrumb" style="font-size: 0.813rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+                <a href="index.html" style="color: var(--color-primary);">Beranda</a>
+                <span style="margin: 0 8px; color: var(--color-text-light);">/</span>
+                <span style="color: var(--color-text); font-weight: 500;">Produk Kayu</span>
             </div>
         </div>
     </section>
 
-    <!-- Intro Section -->
-    <section class="section value-props">
+    <!-- Page Header -->
+    <section class="section" style="padding-bottom: 0;">
         <div class="container">
-            <div class="wood-feature-grid">
-                <div class="wood-feature-content reveal">
-                    <div class="label">Tentang Produk Kami</div>
-                    <h2>Kayu Berkualitas Produksi Sendiri</h2>
-                    <p>Sebagai produsen kayu dengan fasilitas produksi sendiri, kami menjamin kualitas produk dari hulu
-                        ke hilir. Setiap kayu yang kami hasilkan melewati quality control ketat untuk memastikan
-                        memenuhi standar industri.</p>
-                    <div class="wood-highlights">
-                        <div class="wood-highlight-item">
-                            <div class="wood-highlight-icon"><i data-lucide="factory"></i></div>
-                            <div class="wood-highlight-text">
-                                <h4>Produksi Sendiri 100%</h4>
-                                <p>Tidak ada pihak ketiga, kontrol kualitas penuh di tangan kami</p>
-                            </div>
-                        </div>
-                        <div class="wood-highlight-item">
-                            <div class="wood-highlight-icon"><i data-lucide="package"></i></div>
-                            <div class="wood-highlight-text">
-                                <h4>Supply Stabil</h4>
-                                <p>Produksi kontinyu memastikan stok selalu tersedia</p>
-                            </div>
-                        </div>
-                        <div class="wood-highlight-item">
-                            <div class="wood-highlight-icon"><i data-lucide="check"></i></div>
-                            <div class="wood-highlight-text">
-                                <h4>Kualitas Terjamin</h4>
-                                <p>Standar kualitas tinggi untuk konstruksi dan industri</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="wood-feature-image reveal delay-1">
-                    <span class="wood-badge">Produksi Utama</span>
-                    <img src="wood_production.png" alt="Produksi Kayu CNP">
-                </div>
+            <div class="section-header">
+                <span class="section-label">Produksi Utama</span>
+                <h2 class="section-title">Produk Kayu Berkualitas Tinggi</h2>
+                <p class="section-desc" style="max-width: 620px;">Kayu produksi sendiri dengan standar industri. Kualitas terjamin, supply stabil untuk kebutuhan konstruksi dan industri Anda.</p>
             </div>
         </div>
     </section>
 
-    <!-- Wood Types -->
-    <section class="section-sm" style="background: var(--color-bg);">
+    <!-- Filter Tabs + Product Grid -->
+    <section class="section" style="background: var(--color-white);">
         <div class="container">
-            <div class="section-header center">
-                <div class="label">Jenis Produk</div>
-                <h2>Berbagai Jenis Kayu Berkualitas</h2>
-                <p>Kami menyediakan berbagai jenis kayu untuk memenuhi berbagai kebutuhan industri dan konstruksi Anda.
-                </p>
+
+            <!-- Filter Tabs -->
+            <div class="product-filter-tabs" id="filterTabs">
+                <button class="active" data-filter="all">Semua</button>
+                <button data-filter="konstruksi">Konstruksi</button>
+                <button data-filter="furnitur">Furnitur</button>
+                <button data-filter="interior">Interior</button>
             </div>
-            <div class="wood-types-grid">
-                <div class="wood-type-card reveal">
-                    <div class="wood-type-img">
+
+            <!-- Product Grid -->
+            <div class="products-grid" id="productGrid">
+
+                <!-- 1. Kayu Meranti -->
+                <div class="product-card" data-category="konstruksi furnitur interior">
+                    <div class="product-card-img">
+                        <span class="product-card-tag">Favorit</span>
                         <img src="wood_products.png" alt="Kayu Meranti">
                     </div>
-                    <div class="wood-type-body">
+                    <div class="product-card-body">
                         <h3>Kayu Meranti</h3>
-                        <p>Kayu keras populer untuk konstruksi, furnitur, dan interior. Tahan lama dengan serat yang
-                            indah.</p>
-                        <div class="wood-specs">
-                            <span class="wood-spec-tag">Konstruksi</span>
-                            <span class="wood-spec-tag">Furnitur</span>
-                            <span class="wood-spec-tag">Interior</span>
-                        </div>
+                        <p>Kayu keras populer untuk konstruksi, furnitur, dan interior. Tahan lama dengan serat yang indah.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
                     </div>
                 </div>
-                <div class="wood-type-card reveal delay-1">
-                    <div class="wood-type-img">
+
+                <!-- 2. Kayu Jati -->
+                <div class="product-card" data-category="furnitur interior">
+                    <div class="product-card-img">
+                        <span class="product-card-tag">Premium</span>
                         <img src="wood_products.png" alt="Kayu Jati" style="filter: hue-rotate(30deg);">
                     </div>
-                    <div class="wood-type-body">
+                    <div class="product-card-body">
                         <h3>Kayu Jati</h3>
-                        <p>Kayu premium dengan keindahan alami. Ideal untuk furnitur high-end dan aplikasi dekoratif.
-                        </p>
-                        <div class="wood-specs">
-                            <span class="wood-spec-tag">Premium</span>
-                            <span class="wood-spec-tag">Furnitur</span>
-                            <span class="wood-spec-tag">Dekoratif</span>
-                        </div>
+                        <p>Kayu premium dengan keindahan alami. Ideal untuk furnitur high-end dan aplikasi dekoratif.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
                     </div>
                 </div>
-                <div class="wood-type-card reveal delay-2">
-                    <div class="wood-type-img">
+
+                <!-- 3. Kayu Kamper -->
+                <div class="product-card" data-category="konstruksi furnitur">
+                    <div class="product-card-img">
                         <img src="wood_products.png" alt="Kayu Kamper" style="filter: hue-rotate(60deg);">
                     </div>
-                    <div class="wood-type-body">
+                    <div class="product-card-body">
                         <h3>Kayu Kamper</h3>
                         <p>Kayu serbaguna dengan aroma alami. Cocok untuk konstruksi umum dan manufaktur furnitur.</p>
-                        <div class="wood-specs">
-                            <span class="wood-spec-tag">Serbaguna</span>
-                            <span class="wood-spec-tag">Konstruksi</span>
-                            <span class="wood-spec-tag">Manufaktur</span>
-                        </div>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
                     </div>
                 </div>
-                <div class="wood-type-card reveal">
-                    <div class="wood-type-img">
+
+                <!-- 4. Kayu Borneo -->
+                <div class="product-card" data-category="konstruksi">
+                    <div class="product-card-img">
+                        <span class="product-card-tag">Struktural</span>
                         <img src="wood_products.png" alt="Kayu Borneo" style="filter: hue-rotate(90deg);">
                     </div>
-                    <div class="wood-type-body">
+                    <div class="product-card-body">
                         <h3>Kayu Borneo</h3>
                         <p>Kayu kuat untuk aplikasi struktural. Populer di proyek konstruksi berskala besar.</p>
-                        <div class="wood-specs">
-                            <span class="wood-spec-tag">Struktural</span>
-                            <span class="wood-spec-tag">Konstruksi</span>
-                            <span class="wood-spec-tag">Besar</span>
-                        </div>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
                     </div>
                 </div>
-                <div class="wood-type-card reveal delay-1">
-                    <div class="wood-type-img">
+
+                <!-- 5. Kayu Agathis -->
+                <div class="product-card" data-category="furnitur interior">
+                    <div class="product-card-img">
                         <img src="wood_products.png" alt="Kayu Agathis" style="filter: hue-rotate(120deg);">
                     </div>
-                    <div class="wood-type-body">
+                    <div class="product-card-body">
                         <h3>Kayu Agathis</h3>
-                        <p>Kayu ringan dengan kualitas stabil. Ideal untuk furnitur, konstruksi ringan, dan industri
-                            kreatif.</p>
-                        <div class="wood-specs">
-                            <span class="wood-spec-tag">Ringan</span>
-                            <span class="wood-spec-tag">Furnitur</span>
-                            <span class="wood-spec-tag">Kreatif</span>
-                        </div>
+                        <p>Kayu ringan dengan kualitas stabil. Ideal untuk furnitur, konstruksi ringan, dan industri kreatif.</p>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
                     </div>
                 </div>
-                <div class="wood-type-card reveal delay-2">
-                    <div class="wood-type-img">
+
+                <!-- 6. Kayu Mindi -->
+                <div class="product-card" data-category="furnitur interior">
+                    <div class="product-card-img">
                         <img src="wood_products.png" alt="Kayu Mindi" style="filter: hue-rotate(150deg);">
                     </div>
-                    <div class="wood-type-body">
+                    <div class="product-card-body">
                         <h3>Kayu Mindi</h3>
                         <p>Kayu dengan tekstur halus dan warna cerah. Favorit untuk furnitur modern dan interior.</p>
-                        <div class="wood-specs">
-                            <span class="wood-spec-tag">Modern</span>
-                            <span class="wood-spec-tag">Interior</span>
-                            <span class="wood-spec-tag">Halus</span>
-                        </div>
+                        <a href="kontak.html" class="product-card-link">Minta Penawaran <i data-lucide="arrow-right" style="width:0.875em;height:0.875em;"></i></a>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Keunggulan Section -->
-    <section class="section" style="background: white;">
+    <!-- CTA Banner -->
+    <section class="section" style="background: var(--color-primary-dark); color: white; text-align: center;">
         <div class="container">
-            <div class="section-header center">
-                <div class="label">Keunggulan Kami</div>
-                <h2>Mengapa Memilih Produk Kayu Kami?</h2>
-                <p>Beberapa keunggulan yang membedakan kami dari supplier kayu pada umumnya.</p>
-            </div>
-            <div class="value-grid" style="grid-template-columns: repeat(4, 1fr);">
-                <div class="value-card reveal">
-                    <div class="value-icon"><i data-lucide="factory"></i></div>
-                    <h3>Produksi Sendiri</h3>
-                    <p>Tidak outsourcing, kontrol kualitas penuh di setiap tahap produksi.</p>
-                </div>
-                <div class="value-card reveal delay-1">
-                    <div class="value-icon"><i data-lucide="bar-chart-3"></i></div>
-                    <h3>Standar Mutu</h3>
-                    <p>Produk sesuai spesifikasi dan standar industri yang berlaku.</p>
-                </div>
-                <div class="value-card reveal delay-2">
-                    <div class="value-icon"><i data-lucide="truck"></i></div>
-                    <h3>Pengiriman Cepat</h3>
-                    <p>Jaringan distribusi luas untuk pengiriman yang efisien ke seluruh Indonesia.</p>
-                </div>
-                <div class="value-card reveal delay-3">
-                    <div class="value-icon"><i data-lucide="coins"></i></div>
-                    <h3>Harga Kompetitif</h3>
-                    <p>Harga langsung dari produsen tanpa perantara.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="section cta-banner">
-        <div class="container">
-            <div class="cta-banner-inner">
-                <h2>Butuh Penawaran Harga Kayu?</h2>
-                <p>Hubungi kami sekarang untuk konsultasi gratis dan penawaran harga terbaik untuk kebutuhan kayu Anda.
-                </p>
-                <div class="cta-banner-actions">
-                    <a href="kontak.html" class="btn btn-primary btn-lg">Minta Penawaran</a>
-                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-wa btn-lg"><i data-lucide="message-circle"></i> Chat WhatsApp</a>
+            <div style="max-width: 640px; margin: 0 auto;">
+                <h2 style="color: white; margin-bottom: var(--space-md);">Butuh Penawaran Harga Kayu?</h2>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: var(--space-xl); font-size: 0.938rem;">Hubungi kami sekarang untuk konsultasi gratis dan penawaran harga terbaik untuk kebutuhan kayu Anda.</p>
+                <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                    <a href="kontak.html" class="btn btn-white btn-lg">Minta Penawaran</a>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary btn-lg" style="background: #25D366; border-color: #25D366;"><i data-lucide="message-circle"></i> Chat WhatsApp</a>
                 </div>
             </div>
         </div>
@@ -308,7 +245,31 @@
     <script src="script.js"></script>
     <script>
         lucide.createIcons();
+
+        // Filter tabs
+        const filterTabs = document.getElementById('filterTabs');
+        const productGrid = document.getElementById('productGrid');
+        const productCards = productGrid.querySelectorAll('.product-card');
+
+        filterTabs.addEventListener('click', function(e) {
+            const btn = e.target.closest('button');
+            if (!btn) return;
+
+            // Update active tab
+            filterTabs.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const filter = btn.dataset.filter;
+
+            productCards.forEach(card => {
+                const categories = card.dataset.category;
+                if (filter === 'all' || categories.includes(filter)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
     </script>
 </body>
-
 </html>

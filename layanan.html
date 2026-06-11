@@ -1,25 +1,40 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Layanan | PT. Cahaya Niaga Persada Overseas</title>
     <meta name="description"
-        content="Layanan produksi kayu, distribusi produk, pengadaan barang, dan kesempatan kerjasama bisnis dengan PT. CNP Overseas.">
+        content="Layanan produksi kayu, distribusi produk industri, pengadaan barang, dan konsultasi teknis dari PT. CNP Overseas.">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
-
 <body>
 
     <!-- Navbar -->
     <nav id="navbar">
+        <div class="nav-contact-bar">
+            <div class="container">
+                <span class="nav-contact-item">
+                    <i data-lucide="mail"></i> info@cnpoverseas.com
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="phone"></i> +62 812-3456-7890
+                </span>
+                <span class="nav-contact-item">
+                    <i data-lucide="map-pin"></i> Gresik, Jawa Timur
+                </span>
+            </div>
+        </div>
         <div class="nav-inner">
             <a href="index.html" class="nav-logo">
                 <img src="Logo Website.png" alt="CNP Logo" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="brand-name">PT. CNP Overseas</span>
+                    <span class="brand-sub">Produsen & Distributor</span>
+                </div>
             </a>
             <div class="nav-links">
                 <a href="index.html">Beranda</a>
@@ -43,146 +58,116 @@
         </div>
     </nav>
 
-    <!-- Page Hero -->
-    <section class="page-hero">
+    <!-- Breadcrumb -->
+    <section class="section" style="margin-top: 72px; padding-bottom: 0;">
         <div class="container">
-            <div class="page-hero-content">
-                <div class="breadcrumb">
-                    <a href="index.html">Beranda</a>
-                    <span class="sep">/</span>
-                    <span>Layanan</span>
-                </div>
-                <div class="label">Apa yang Kami Tawarkan</div>
-                <h1>Layanan untuk Kebutuhan Bisnis Anda</h1>
-                <p>Solusi lengkap dari produksi hingga distribusi. Kami siap menjadi mitra strategis bisnis Anda.</p>
+            <div class="breadcrumb" style="font-size: 0.813rem; color: var(--color-text-muted); margin-bottom: var(--space-md);">
+                <a href="index.html" style="color: var(--color-primary);">Beranda</a>
+                <span style="margin: 0 8px; color: var(--color-text-light);">/</span>
+                <span style="color: var(--color-text); font-weight: 500;">Layanan</span>
             </div>
         </div>
     </section>
 
-    <!-- Services List -->
-    <section class="section value-props">
+    <!-- Page Header -->
+    <section class="section" style="padding-bottom: 0;">
         <div class="container">
-            <div class="services-grid" style="grid-template-columns: 1fr;">
-                <!-- Service 1 -->
-                <div class="service-card reveal" style="border-left: 4px solid var(--color-primary);">
-                    <div class="service-icon service-icon-brown" style="width: 72px; height: 72px; font-size: 2rem;"><i data-lucide="axe"></i>
-                    </div>
-                    <div class="service-body" style="flex: 1;">
-                        <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Produksi Kayu</h3>
-                        <p style="font-size: 1rem; line-height: 1.8; color: var(--color-text-muted);">Layanan produksi
-                            kayu dengan standar industri tinggi. Dengan fasilitas produksi sendiri, kami mengontrol
-                            kualitas dari bahan baku hingga produk jadi. Tersedia berbagai jenis kayu: Meranti, Jati,
-                            Kamper, Borneo, Agathis, dan Mindi. Cocok untuk kebutuhan konstruksi, furnitur, dan
-                            industri.</p>
-                        <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
-                            <span class="wood-spec-tag">Konstruksi</span>
-                            <span class="wood-spec-tag">Furnitur</span>
-                            <span class="wood-spec-tag">Industri</span>
-                            <span class="wood-spec-tag">Quality Control</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="service-card reveal delay-1" style="border-left: 4px solid var(--color-secondary);">
-                    <div class="service-icon service-icon-green" style="width: 72px; height: 72px; font-size: 2rem;"><i data-lucide="package"></i>
-                    </div>
-                    <div class="service-body" style="flex: 1;">
-                        <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Distribusi Produk</h3>
-                        <p style="font-size: 1rem; line-height: 1.8; color: var(--color-text-muted);">Jaringan
-                            distribusi luas untuk menjangkau seluruh Indonesia. Selain kayu produksi sendiri, kami juga
-                            mendistribusikan berbagai produk industri: garam, pasta cabai, pupuk organik, arang,
-                            sparepart alat berat, dan produk peternakan. Pengiriman efisien dan tepat waktu.</p>
-                        <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
-                            <span class="wood-spec-tag">Nasional</span>
-                            <span class="wood-spec-tag">Efisien</span>
-                            <span class="wood-spec-tag">Terpercaya</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="service-card reveal delay-2" style="border-left: 4px solid var(--color-cta);">
-                    <div class="service-icon service-icon-orange" style="width: 72px; height: 72px; font-size: 2rem;"><i data-lucide="shopping-cart"></i>
-                    </div>
-                    <div class="service-body" style="flex: 1;">
-                        <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Pengadaan Barang</h3>
-                        <p style="font-size: 1rem; line-height: 1.8; color: var(--color-text-muted);">Layanan pengadaan
-                            barang terpadu untuk memenuhi berbagai kebutuhan industri Anda. Kami membantu Anda
-                            mendapatkan produk berkualitas dengan harga kompetitif melalui jaringan supplier terpercaya.
-                            Proses mudah, hasil maksimal.</p>
-                        <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
-                            <span class="wood-spec-tag">Terpadu</span>
-                            <span class="wood-spec-tag">Kompetitif</span>
-                            <span class="wood-spec-tag">Mudah</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="service-card reveal delay-3" style="border-left: 4px solid var(--color-primary);">
-                    <div class="service-icon service-icon-brown" style="width: 72px; height: 72px; font-size: 2rem;"><i data-lucide="handshake"></i>
-                    </div>
-                    <div class="service-body" style="flex: 1;">
-                        <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Kerjasama Bisnis</h3>
-                        <p style="font-size: 1rem; line-height: 1.8; color: var(--color-text-muted);">Terbuka untuk
-                            berbagai bentuk partnership dan cooperation bisnis. Apakah Anda mencari supplier kayu
-                            reguler, distributor, atau partner strategis? Mari diskusikan bagaimana kami bisa saling
-                            menguntungkan dengan hubungan jangka panjang.</p>
-                        <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
-                            <span class="wood-spec-tag">Supplier Reguler</span>
-                            <span class="wood-spec-tag">Distributor</span>
-                            <span class="wood-spec-tag">Partner Strategis</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="section-header">
+                <span class="section-label">Layanan Kami</span>
+                <h2 class="section-title">Solusi Lengkap untuk Kebutuhan Bisnis Anda</h2>
+                <p class="section-desc" style="max-width: 620px;">Dari produksi kayu hingga distribusi produk industri, kami menyediakan layanan terpadu yang dapat diandalkan untuk mendukung operasional bisnis Anda.</p>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us -->
-    <section class="section" style="background: var(--color-bg);">
+    <!-- Service Blocks -->
+    <section class="section" style="background: var(--color-white);">
         <div class="container">
-            <div class="section-header center">
-                <div class="label">Keunggulan Layanan</div>
-                <h2>Mengapa Berkolaborasi dengan Kami?</h2>
-                <p>Beberapa alasan mengapa kami adalah pilihan yang tepat untuk kebutuhan bisnis Anda.</p>
-            </div>
-            <div class="value-grid">
-                <div class="value-card reveal">
-                    <div class="value-icon"><i data-lucide="factory"></i></div>
-                    <h3>Produksi Sendiri</h3>
-                    <p>Kontrol kualitas penuh dari hulu ke hilir. Tidak ada pihak ketiga yang mengurangi kualitas.</p>
+
+            <!-- Service 1: Produksi Kayu (image left) -->
+            <div class="service-block">
+                <div>
+                    <img src="assets/Home-About.jpg" alt="Produksi Kayu" class="service-block-image">
                 </div>
-                <div class="value-card reveal delay-1">
-                    <div class="value-icon"><i data-lucide="coins"></i></div>
-                    <h3>Harga Langsung</h3>
-                    <p>Harga langsung dari produsen. Tanpa perantara berarti harga lebih kompetitif untuk Anda.</p>
-                </div>
-                <div class="value-card reveal delay-2">
-                    <div class="value-icon"><i data-lucide="clock"></i></div>
-                    <h3>Tepat Waktu</h3>
-                    <p>Komitmen pengiriman tepat waktu adalah prioritas kami. Waktu adalah uang bisnis Anda.</p>
-                </div>
-                <div class="value-card reveal delay-3">
-                    <div class="value-icon"><i data-lucide="phone"></i></div>
-                    <h3>Responsif</h3>
-                    <p>Tim kami siap membantu Anda dengan respons cepat dan konsultasi gratis.</p>
+                <div class="service-block-content">
+                    <span class="section-label">Layanan 01</span>
+                    <h3>Produksi Kayu</h3>
+                    <p>Layanan produksi kayu dengan standar industri tinggi. Dengan fasilitas produksi sendiri, kami mengontrol kualitas dari bahan baku hingga produk jadi. Tersedia berbagai jenis kayu: Meranti, Jati, Kamper, Borneo, Agathis, dan Mindi — cocok untuk kebutuhan konstruksi, furnitur, dan industri.</p>
+                    <ul class="service-benefits">
+                        <li><span class="check-icon">✓</span> Kontrol kualitas penuh dari hulu ke hilir</li>
+                        <li><span class="check-icon">✓</span> Berbagai jenis kayu lokal berkualitas tinggi</li>
+                        <li><span class="check-icon">✓</span> Mampu melayani pesanan dalam volume besar</li>
+                    </ul>
+                    <a href="kontak.html" class="btn btn-primary">Konsultasi Kebutuhan Kayu</a>
                 </div>
             </div>
+
+            <!-- Service 2: Distribusi (image right) -->
+            <div class="service-block reverse">
+                <div>
+                    <img src="hero_warehouse.png" alt="Distribusi Produk Industri" class="service-block-image">
+                </div>
+                <div class="service-block-content">
+                    <span class="section-label">Layanan 02</span>
+                    <h3>Distribusi Produk Industri</h3>
+                    <p>Jaringan distribusi luas untuk menjangkau seluruh Indonesia. Selain kayu produksi sendiri, kami juga mendistribusikan berbagai produk industri: garam industri, pasta cabai, pupuk organik, arang, sparepart alat berat, dan produk peternakan. Pengiriman efisien dan tepat waktu.</p>
+                    <ul class="service-benefits">
+                        <li><span class="check-icon">✓</span> Jaringan distribusi nasional yang luas</li>
+                        <li><span class="check-icon">✓</span> Pengiriman tepat waktu dan efisien</li>
+                        <li><span class="check-icon">✓</span> Portofolio produk industri yang beragam</li>
+                    </ul>
+                    <a href="kontak.html" class="btn btn-primary">Diskusikan Kebutuhan Distribusi</a>
+                </div>
+            </div>
+
+            <!-- Service 3: Pengadaan (image left) -->
+            <div class="service-block">
+                <div>
+                    <img src="assets/Home-Kayu1.jpg" alt="Pengadaan Barang" class="service-block-image">
+                </div>
+                <div class="service-block-content">
+                    <span class="section-label">Layanan 03</span>
+                    <h3>Pengadaan Barang</h3>
+                    <p>Layanan pengadaan barang terpadu untuk memenuhi berbagai kebutuhan industri Anda. Kami membantu Anda mendapatkan produk berkualitas dengan harga kompetitif melalui jaringan supplier terpercaya. Proses mudah, hasil maksimal.</p>
+                    <ul class="service-benefits">
+                        <li><span class="check-icon">✓</span> Harga kompetitif melalui jaringan supplier luas</li>
+                        <li><span class="check-icon">✓</span> Supplier terpercaya dan telah terseleksi</li>
+                        <li><span class="check-icon">✓</span> Proses pengadaan yang efisien dan transparan</li>
+                    </ul>
+                    <a href="kontak.html" class="btn btn-primary">Ajukan Pengadaan Barang</a>
+                </div>
+            </div>
+
+            <!-- Service 4: Konsultasi Teknis (image right) -->
+            <div class="service-block reverse">
+                <div>
+                    <img src="wood_products.png" alt="Konsultasi Teknis" class="service-block-image">
+                </div>
+                <div class="service-block-content">
+                    <span class="section-label">Layanan 04</span>
+                    <h3>Konsultasi Teknis</h3>
+                    <p>Tim kami berpengalaman dalam membantu mitra bisnis memilih jenis kayu dan spesifikasi produk yang tepat sesuai kebutuhan proyek Anda. Kami memberikan rekomendasi teknis yang akurat, mulai dari pemilihan material hingga estimasi kebutuhan.</p>
+                    <ul class="service-benefits">
+                        <li><span class="check-icon">✓</span> Konsultasi gratis untuk pemilihan material</li>
+                        <li><span class="check-icon">✓</span> Rekomendasi spesifikasi teknis yang tepat</li>
+                        <li><span class="check-icon">✓</span> Sampling produk sebelum pemesanan</li>
+                    </ul>
+                    <a href="kontak.html" class="btn btn-primary">Dapatkan Konsultasi Gratis</a>
+                </div>
+            </div>
+
         </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section cta-banner">
+    <!-- CTA Banner -->
+    <section class="section" style="background: var(--color-primary-dark); color: white; text-align: center;">
         <div class="container">
-            <div class="cta-banner-inner">
-                <h2>Siap Memulai Kerjasama?</h2>
-                <p>Hubungi kami sekarang untuk diskusi lebih lanjut. Tim kami siap membantu menemukan solusi terbaik
-                    untuk kebutuhan bisnis Anda.</p>
-                <div class="cta-banner-actions">
-                    <a href="kontak.html" class="btn btn-primary btn-lg">Hubungi Kami</a>
-                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-wa btn-lg"><i data-lucide="message-circle"></i> WhatsApp</a>
+            <div style="max-width: 640px; margin: 0 auto;">
+                <h2 style="color: white; margin-bottom: var(--space-md);">Siap Memulai Kerjasama?</h2>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: var(--space-xl); font-size: 0.938rem;">Hubungi kami sekarang untuk diskusi lebih lanjut. Tim kami siap membantu menemukan solusi terbaik untuk kebutuhan bisnis Anda.</p>
+                <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                    <a href="kontak.html" class="btn btn-white btn-lg">Hubungi Kami</a>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-primary btn-lg" style="background: #25D366; border-color: #25D366;"><i data-lucide="message-circle"></i> WhatsApp</a>
                 </div>
             </div>
         </div>
@@ -247,5 +232,4 @@
         lucide.createIcons();
     </script>
 </body>
-
 </html>
