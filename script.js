@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
     initNavbar();
     initContactForm();
     initWhatsAppLinks();
+    updateCopyrightYear();
 });
 
 /**
@@ -68,11 +69,11 @@ function initContactForm() {
         const company = document.getElementById('company').value.trim();
         const email = document.getElementById('email').value.trim();
         const phone = document.getElementById('phone').value.trim();
-        const product = document.getElementById('product').value;
+        const subject = document.getElementById('subject').value.trim();
         const message = document.getElementById('message').value.trim();
 
         // Validation
-        if (!name || !company || !email || !product || !message) {
+        if (!name || !email || !phone || !subject || !message) {
             alert('Mohon lengkapi semua field yang wajib diisi.');
             return;
         }
@@ -80,11 +81,11 @@ function initContactForm() {
         // Build WhatsApp message
         let waMessage = `Halo, saya ingin inquiry:\n\n`;
         waMessage += `*Nama:* ${name}\n`;
-        waMessage += `*Perusahaan:* ${company}\n`;
+        if (company) waMessage += `*Perusahaan:* ${company}\n`;
         waMessage += `*Email:* ${email}\n`;
-        if (phone) waMessage += `*Telepon:* ${phone}\n`;
-        waMessage += `*Produk:* ${product}\n`;
-        waMessage += `*Kebutuhan:*\n${message}`;
+        waMessage += `*Telepon:* ${phone}\n`;
+        waMessage += `*Subjek:* ${subject}\n`;
+        waMessage += `*Pesan:*\n${message}`;
 
         // Encode and redirect to WhatsApp
         const encodedMessage = encodeURIComponent(waMessage);
@@ -104,6 +105,17 @@ function initWhatsAppLinks() {
         if (updated !== href) {
             link.setAttribute('href', updated);
         }
+    });
+}
+
+
+/**
+ * Update copyright year dynamically
+ */
+function updateCopyrightYear() {
+    document.querySelectorAll('.footer-bottom span:first-child').forEach(function (span) {
+        const currentYear = new Date().getFullYear();
+        span.textContent = span.textContent.replace(/\d{4}/, currentYear);
     });
 }
 

@@ -1173,6 +1173,27 @@ textarea.form-control {
   margin-top: 1px;
 }
 
+/* ─── Breadcrumb ──────────────────────────── */
+.breadcrumb {
+  font-size: 0.813rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.breadcrumb a {
+  color: var(--color-primary);
+}
+
+.breadcrumb .separator {
+  margin: 0 8px;
+  color: var(--color-text-light);
+}
+
+.breadcrumb .current {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
 /* ─── Responsive ───────────────────────────── */
 @media (max-width: 1024px) {
   .products-grid {
